@@ -1,0 +1,32 @@
+### GET request to get all patients
+GET http://localhost:4000/patients
+
+###
+
+### POST request to crate a new patient
+POST http://localhost:4000/patients/new
+Content-Type: application/json
+
+{
+  "name": "SAi Nikhil",
+  "email": "nikhil@gmail.com",
+  "address": "1515 s Yale",
+  "dateofbirth": "1998-09-09",
+  "registeredDate": "2025-01-01"
+}
+
+###
+PUT http://localhost:4000/patients/12eb507a-5b24-4788-bc00-6b2fdf601247
+Content-Type: application/json
+
+{
+  "name": "Sai Nikhil Edulakanti",
+  "address": "1515 s Yale",
+  "dateofbirth": "1998-09-09",
+  "email": "nikhil@gmail.com"
+
+}
+
+
+###
+DELETE http://localhost:4000/patients/12eb507a-5b24-4788-bc00-6b2fdf601247
